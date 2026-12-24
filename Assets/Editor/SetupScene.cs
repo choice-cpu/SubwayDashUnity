@@ -15,4 +15,12 @@ public static class SetupScene
         AssetDatabase.SaveAssets();
         Debug.Log("BUILD_OK");
     }
+
+    [MenuItem("Tools/Play Runner")]
+    public static void AutoPlay()
+    {
+        EditorApplication.delayCall += () => {
+            if (!EditorApplication.isPlaying) EditorApplication.isPlaying = true;
+        };
+    }
 }
