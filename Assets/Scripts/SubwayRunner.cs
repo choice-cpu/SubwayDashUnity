@@ -51,11 +51,6 @@ public class SubwayRunner : MonoBehaviour
         Box("Ground", Color.white, new Vector3(0, -0.5f, 35), new Vector3(8f, 1, 115), 0);
         for (int i = -1; i <= 2; i++)
             Box("Line" + i, Color.white, new Vector3((i - 0.5f) * LANE, 0.01f, 35), new Vector3(.06f, .02f, 115), 1);
-        for (int i = 0; i < 14; i++)
-            Box("Building" + i, Color.white,
-                new Vector3((i % 2 == 0 ? -1 : 1) * (5.5f + (i % 3) * 1.5f), 3 + (i * 7 % 9) * .5f, 8 + i * 6),
-                new Vector3(2.5f, 6 + (i * 7 % 9), 2.5f), 0);
-
         player = Box("Player", Color.white, new Vector3(0, .6f, 0), new Vector3(.9f, 1.2f, .9f), 2);
         best = PlayerPrefs.GetInt("Best", 0);
     }
